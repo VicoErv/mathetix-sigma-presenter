@@ -1,0 +1,8 @@
+flask
+flask-cors
+werkzeug
+pix2tex
+torch
+torchvision
+flask-sqlalchemy
+requests
